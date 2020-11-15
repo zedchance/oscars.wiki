@@ -183,7 +183,7 @@ return all of the `MUSIC` categories.
 
 ### What it returns
 
-Each endpoint returns a `Movie` object that contains fields about the movie. Each `Movie` has an array of `Awards` that the movie has been nominated for, or won.
+Each endpoint returns a `Movie` object that contains fields about the movie. Each `Movie` has an array of `Award`s that the movie has been nominated for, or won.
 
 For example
 
