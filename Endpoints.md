@@ -19,6 +19,8 @@ For example:
 localhost:8080/hello?name=World
 ```
 
+---
+
 ### `/all`
 
 This is an endpoint that returns **all** movies available.
@@ -28,6 +30,8 @@ For example:
 ```
 localhost:8080/all
 ```
+
+---
 
 ### `/movie`
 
@@ -39,6 +43,8 @@ For example:
 ```
 localhost:8080/movie/titanic
 ```
+
+---
 
 ### `/category`
 
