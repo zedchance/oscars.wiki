@@ -52,6 +52,24 @@ This is an endpoint that returns a collection of movies that have an award in a 
 It uses the syntax `/movie/{category}`, where `category` is from the list below.
 Optionally, you can add the option `winner` to filter movies that have won or not.
 
+For example:
+
+```
+localhost:8080/category/ACTOR
+localhost:8080/category/DIRECTING?winner=true
+localhost:8080/category/BEST%20PICTURE?winner=false
+```
+
+You can make your search less specific, for example
+
+```
+localhost:8080/category/MUSIC
+```
+
+return all of the `MUSIC` categories.
+
+The categories available to search by are:
+
 ```
 ACTOR
 ACTOR IN A LEADING ROLE
@@ -162,22 +180,6 @@ WRITING (Story and Screenplay--based on material not previously published or pro
 WRITING (Story and Screenplay--written directly for the screen)
 WRITING (Title Writing)
 ```
-
-For example:
-
-```
-localhost:8080/category/ACTOR
-localhost:8080/category/DIRECTING?winner=true
-localhost:8080/category/BEST%20PICTURE?winner=false
-```
-
-You can make your search less specific, for example
-
-```
-localhost:8080/category/MUSIC
-```
-
-return all of the `MUSIC` categories.
 
 ---
 
