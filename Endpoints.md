@@ -229,3 +229,12 @@ returns this JSON response:
 ```
 
 For endpoints that return a collection, the return JSON will be an array of `Movie` objects.
+
+If a specified movie or category isn't found, an error message is returned along with a status code. For example:
+
+```JSON
+{
+  "error": "Category not found",
+  "status_code": 404
+}
+```
