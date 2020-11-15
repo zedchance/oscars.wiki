@@ -3,7 +3,7 @@
 A REST API for searching for Oscar winning/nominated movies. Created by `team-3` for CSC131 in Fall 2020.
 
 - [Deliverables](https://github.com/zedchance/oscars/blob/master/DELIVERABLES.md)
-- [How to use the API (Endpoints)]()
+- [How to use the API (Endpoints)](https://github.com/zedchance/oscars/wiki/Endpoints)
 
 ## Team
 
