@@ -16,3 +16,5 @@ Nicholas Bailey | Dev
 Harnoor Singh | Dev
 Visoth Cheam | Dev
 Michael Lutsik | Dev
+
+View contributions [here](https://github.com/zedchance/oscars/graphs/contributors).
