@@ -1,3 +1,5 @@
+# How to use
+
 Run the `ApiApplication` file and visit `localhost:8080`. 
 
 * [`/hello`](#hello)
