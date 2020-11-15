@@ -164,6 +164,8 @@ localhost:8080/category/DIRECTING
 localhost:8080/category/BEST%20PICTURE
 ```
 
+---
+
 ### What it returns
 
 Each endpoint returns a `Movie` object that contains fields about the movie. Each `Movie` has an array of `Awards` that the movie has been nominated for, or won.
