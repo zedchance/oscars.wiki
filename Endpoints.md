@@ -43,7 +43,8 @@ localhost:8080/movie/titanic
 ### `/category`
 
 This is an endpoint that returns a collection of movies that have an award in a specific category.
-It uses the syntax `/movie/{category}`, where `category` is from the list below:
+It uses the syntax `/movie/{category}`, where `category` is from the list below.
+Optionally, you can add the option `winner` to filter movies that have won or not.
 
 ```
 ACTOR
@@ -160,8 +161,8 @@ For example:
 
 ```
 localhost:8080/category/ACTOR
-localhost:8080/category/DIRECTING
-localhost:8080/category/BEST%20PICTURE
+localhost:8080/category/DIRECTING?winner=true
+localhost:8080/category/BEST%20PICTURE?winner=false
 ```
 
 You can make your search less specific, for example
