@@ -164,6 +164,14 @@ localhost:8080/category/DIRECTING
 localhost:8080/category/BEST%20PICTURE
 ```
 
+You can make your search less specific, for example
+
+```
+localhost:8080/category/MUSIC
+```
+
+return all of the `MUSIC` categories.
+
 ---
 
 ### What it returns
