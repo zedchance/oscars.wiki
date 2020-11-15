@@ -212,3 +212,5 @@ returns this JSON response:
   "error": "false"
 }
 ```
+
+For endpoints that return a collection, the return JSON will be an array of `Movie` objects.
