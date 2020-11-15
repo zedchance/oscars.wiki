@@ -7,4 +7,4 @@
     - [`/all`](https://github.com/zedchance/oscars/wiki/Endpoints#all)
     - [`/movie`](https://github.com/zedchance/oscars/wiki/Endpoints#movie)
     - [`/category`](https://github.com/zedchance/oscars/wiki/Endpoints#category)
-    - [What it returns](https://github.com/zedchance/oscars/wiki/Endpoints#what-it-returns)
+- [What it returns](https://github.com/zedchance/oscars/wiki/Endpoints#what-it-returns)
