@@ -1,0 +1,17 @@
+# `team-3` Oscars project wiki
+
+A REST API for searching for Oscar winning/nominated movies. Created by `team-3` for CSC131 in Fall 2020.
+
+- [Deliverables](https://github.com/zedchance/oscars/blob/master/DELIVERABLES.md)
+- [How to use the API (Endpoints)]()
+
+## Team
+
+Name | Role
+--- | ---
+Zed Chance | Scrum master / Dev
+Victor Galbraith | Product Owner / Dev
+Nicholas Bailey | Dev
+Harnoor Singh | Dev
+Visoth Cheam | Dev
+Michael Lutsik | Dev
