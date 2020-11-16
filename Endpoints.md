@@ -81,7 +81,7 @@ You can make your search less specific, for example
 localhost:8080/category/MUSIC
 ```
 
-return all of the `MUSIC` categories.
+return all of the movies with nominations/wins in the `MUSIC` categories.
 
 The categories available to search by are:
 
