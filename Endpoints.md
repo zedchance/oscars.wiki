@@ -16,6 +16,7 @@ It optionally takes a parameter `name`.
 For example:
 
 ```
+localhost:8080/hello
 localhost:8080/hello?name=World
 ```
 
