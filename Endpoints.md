@@ -41,8 +41,23 @@ It uses the syntax `/movie/{title}`.
 For example:
 
 ```
+localhost:8080/movie/joker
+```
+
+If there are duplicates of a movie by title, the oldest one is returned. To handle this, a `year` option can be specified.
+For example:
+
+```
 localhost:8080/movie/titanic
 ```
+
+returns the 1953 version, and
+
+```
+localhost:8080/movie/titanic?year=1997
+```
+
+returns the 1997 version.
 
 ---
 
