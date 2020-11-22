@@ -1,5 +1,6 @@
 # `team-3` oscars
 
+- [Home](https://github.com/zedchance/oscars/wiki)
 - [Team](https://github.com/zedchance/oscars/wiki#team)
 - [Deliverables](https://github.com/zedchance/oscars/blob/master/DELIVERABLES.md)
 - [How to use the API (Endpoints)](https://github.com/zedchance/oscars/wiki/Endpoints)
