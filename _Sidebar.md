@@ -9,3 +9,4 @@
     - [`/category`](https://github.com/zedchance/oscars/wiki/Endpoints#category)
 - [What it returns](https://github.com/zedchance/oscars/wiki/Endpoints#what-it-returns)
 - [Mockups](https://github.com/zedchance/oscars/wiki/Mockups)
+- [SonarQube analysis](https://github.com/zedchance/oscars/wiki/SonarQube-analysis)
