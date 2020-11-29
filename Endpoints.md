@@ -24,6 +24,8 @@ localhost:8080/hello?name=World
 
 ### `/all`
 
+_Collection resource_
+
 This is an endpoint that returns **all** movies available.
 
 For example:
@@ -35,6 +37,8 @@ localhost:8080/all
 ---
 
 ### `/movie`
+
+_Singleton resource_
 
 This is an endpoint that returns a specific movie by title.
 It uses the syntax `/movie/{title}`.
@@ -63,6 +67,8 @@ returns the 1997 version.
 ---
 
 ### `/category`
+
+_Collection resource_
 
 This is an endpoint that returns a collection of movies that have an award in a specific category.
 It uses the syntax `/movie/{category}`, where `category` is from the list below.
