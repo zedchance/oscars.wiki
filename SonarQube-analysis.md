@@ -8,6 +8,6 @@
 
 # Nov 28 cleanup
 
-Victor cleaned up problems found by SonarQube in [PR #24](https://github.com/zedchance/oscars/pull/24).
+Victor cleaned up problems found by SonarQube in PR [#24](https://github.com/zedchance/oscars/pull/24).
 
 ---
