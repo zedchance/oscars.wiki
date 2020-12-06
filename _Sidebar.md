@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/zedchance/oscars/wiki)
 - [Team](https://github.com/zedchance/oscars/wiki#team)
+- [Public Deployment](https://app-oscars-201125153147.azurewebsites.net/)
 - [Deliverables](https://github.com/zedchance/oscars/blob/master/DELIVERABLES.md)
 - [How to use the API (Endpoints)](https://github.com/zedchance/oscars/wiki/Endpoints)
     - [`/hello`](https://github.com/zedchance/oscars/wiki/Endpoints#hello)
