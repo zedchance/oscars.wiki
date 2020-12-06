@@ -5,6 +5,7 @@ Run the `ApiApplication` file and visit `localhost:8080`.
 * [`/hello`](#hello)
 * [`/all`](#all)
 * [`/movie`](#movie)
+* [`/random`](#random)
 * [`/category`](#category)
 * [What it returns](#what-it-returns)
 
@@ -63,6 +64,20 @@ localhost:8080/movie/titanic?year=1997
 ```
 
 returns the 1997 version.
+
+---
+
+### `/random`
+
+_Singleton resource_
+
+This is an endpoint that returns a **random** Oscar-nominated movie.
+
+For example:
+
+```
+localhost:8080/random
+```
 
 ---
 
