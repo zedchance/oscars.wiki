@@ -7,6 +7,7 @@ A REST API for searching for Oscar winning/nominated movies. Created by `team-3`
 - [How to use the API (Endpoints)](https://github.com/zedchance/oscars/wiki/Endpoints)
 - [What the API returns](https://github.com/zedchance/oscars/wiki/Endpoints#what-it-returns)
 - [Mockups](https://github.com/zedchance/oscars/wiki/Mockups)
+- [Diagrams](https://github.com/zedchance/oscars/wiki/Diagrams)
 - [SonarQube analysis](https://github.com/zedchance/oscars/wiki/SonarQube-analysis)
 
 ## Team
