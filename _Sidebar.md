@@ -13,4 +13,5 @@
     - [`/winner`](https://github.com/zedchance/oscars/wiki/Endpoints#winner)
 - [What it returns](https://github.com/zedchance/oscars/wiki/Endpoints#what-it-returns)
 - [Mockups](https://github.com/zedchance/oscars/wiki/Mockups)
+- [Diagrams](https://github.com/zedchance/oscars/wiki/Diagrams)
 - [SonarQube analysis](https://github.com/zedchance/oscars/wiki/SonarQube-analysis)
