@@ -44,7 +44,7 @@ localhost:8080/all/2000/2005
 
 _Singleton resource_
 
-This is an endpoint that returns a specific movie by title.
+This is an endpoint that returns a specific movie by title, returns a title containing the search if an exact match isn't found.
 It uses the syntax `/movie/{title}`.
 
 For example:
