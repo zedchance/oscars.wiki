@@ -7,6 +7,7 @@ Run the `ApiApplication` file and visit `localhost:8080`.
 * [`/movie`](#movie)
 * [`/random`](#random)
 * [`/category`](#category)
+* [`/winner`](#winner)
 * [What it returns](#what-it-returns)
 
 ### `/hello`
@@ -222,7 +223,20 @@ WRITING (Title Writing)
 
 ---
 
-### What it returns
+### `/winner`
+
+_Collection resource_
+
+This is an endpoint that returns a collection of Oscar-winning movies.
+
+For example:
+
+```
+localhost:8080/winner
+```
+
+
+# What it returns
 
 Each endpoint returns a `Movie` object that contains fields about the movie. Each `Movie` has an array of `Award`s that the movie has been nominated for, or won.
 
