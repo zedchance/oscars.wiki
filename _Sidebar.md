@@ -10,6 +10,7 @@
     - [`/movie`](https://github.com/zedchance/oscars/wiki/Endpoints#movie)
     - [`/random`](https://github.com/zedchance/oscars/wiki/Endpoints#random)
     - [`/category`](https://github.com/zedchance/oscars/wiki/Endpoints#category)
+    - [`/winner`](https://github.com/zedchance/oscars/wiki/Endpoints#winner)
 - [What it returns](https://github.com/zedchance/oscars/wiki/Endpoints#what-it-returns)
 - [Mockups](https://github.com/zedchance/oscars/wiki/Mockups)
 - [SonarQube analysis](https://github.com/zedchance/oscars/wiki/SonarQube-analysis)
