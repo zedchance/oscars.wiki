@@ -27,12 +27,14 @@ localhost:8080/hello?name=World
 
 _Collection resource_
 
-This is an endpoint that returns **all** movies available.
+This is an endpoint that returns **all** movies available. A year range can be specified with the syntax `/all/year1/year2` where `year2` is optional.
 
 For example:
 
 ```
 localhost:8080/all
+localhost:8080/all/1965
+localhost:8080/all/2000/2005
 ```
 
 ---
