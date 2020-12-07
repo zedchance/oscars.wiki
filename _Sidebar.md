@@ -2,7 +2,6 @@
 
 - [Home](https://github.com/zedchance/oscars/wiki)
 - [Team](https://github.com/zedchance/oscars/wiki#team)
-- [Public Deployment](https://app-oscars-201125153147.azurewebsites.net/)
 - [Deliverables](https://github.com/zedchance/oscars/blob/master/DELIVERABLES.md)
 - [How to use the API (Endpoints)](https://github.com/zedchance/oscars/wiki/Endpoints)
     - [`/hello`](https://github.com/zedchance/oscars/wiki/Endpoints#hello)
@@ -11,7 +10,8 @@
     - [`/random`](https://github.com/zedchance/oscars/wiki/Endpoints#random)
     - [`/category`](https://github.com/zedchance/oscars/wiki/Endpoints#category)
     - [`/winner`](https://github.com/zedchance/oscars/wiki/Endpoints#winner)
-- [What it returns](https://github.com/zedchance/oscars/wiki/Endpoints#what-it-returns)
+    - [What it returns](https://github.com/zedchance/oscars/wiki/Endpoints#what-it-returns)
+- [Public Deployment](https://app-oscars-201125153147.azurewebsites.net/)
 - [Mockups](https://github.com/zedchance/oscars/wiki/Mockups)
 - [Diagrams](https://github.com/zedchance/oscars/wiki/Diagrams)
 - [SonarQube analysis](https://github.com/zedchance/oscars/wiki/SonarQube-analysis)
